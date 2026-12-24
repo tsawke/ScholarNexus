@@ -8,7 +8,7 @@ ScholarNexus 是一个面向论文探索、证据追踪和阅读决策的交互�
 
 ## 快速开始
 
-需要 Node.js 18+：
+需要 Node.js 18 或更高版本。在仓库根目录打开 PowerShell，启动本地开发服务。
 
 ```powershell
 npm.cmd run dev
