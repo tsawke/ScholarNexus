@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # ScholarNexus Prototype
 
 ScholarNexus 是一个面向论文探索、证据追踪和阅读决策的交互式研究知识地图 Prototype。当前演示以 Transformer / Attention 研究脉络为种子，重点验证“可解释的论文关系图谱”是否比线性检索更适合研究调研。
