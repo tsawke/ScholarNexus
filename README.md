@@ -8,6 +8,10 @@ ScholarNexus 是一个面向论文探索、证据追踪和阅读决策的交互�
 
 ![ScholarNexus 主界面](artifacts/prototype-home.png)
 
+## 演示数据
+
+[示例数据](src/demo-data.js) 随项目在本地加载，无需账号或访问密钥。图中既有引用关系，也有用于演示的相似度分数。撰写调研报告时，请回到论文原文核对引用和研究结论。
+
 ## 快速开始
 
 需要 Node.js 18 或更高版本。在仓库根目录打开 PowerShell，启动本地开发服务。
